@@ -1,0 +1,7 @@
+.row.col-12
+  = link_to I18n.t('generic.back_link'), root_path, class: 'btn btn-link'
+.row.col-12.card
+  .card-header
+    = I18n.t('currency.chart.title', base_code: @base_code, code: @code)
+  .card-body
+    = line_chart @chart_data

@@ -1,0 +1,12 @@
+.row.col-12
+  = link_to I18n.t('currency.chart.link'), chart_currencies_path, class: 'btn btn-link'
+.row.card.col-12
+  .card-header
+    = I18n.t('dashboard.index.title')
+  .card-body
+    == simple_form_for(:currency, url: convert_currencies_path, method: :post) do |f|
+      = f.input :from_currency, label: I18n.t('dashboard.index.from_currency')
+      = f.input :to_currency, label: I18n.t('dashboard.index.to_currency')
+      = f.input :amount, label: I18n.t('dashboard.index.amount')
+      = f.input :date, as: :string, label: I18n.t('dashboard.index.date'), input_html: { type: :date }
+      = f.submit I18n.t('currency.convert'), class: 'btn btn-primary'

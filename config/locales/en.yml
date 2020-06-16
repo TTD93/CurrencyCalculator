@@ -1,0 +1,31 @@
+---
+en:
+  currency:
+    chart:
+      link: Chart of rates
+      title: Chart of %{code} in %{base_code}
+    convert: Convert amount
+    show:
+      amount: Amount
+      date: Date
+      from_currency: From currency
+      title: Title
+      to_currency: To currency
+  dashboard:
+    index:
+      amount: Amount
+      date: Date
+      from_currency: From currency
+      title: Currency converter
+      to_currency: To currency
+  errors:
+    convert:
+      date_in_future: Date in future
+    rates:
+      beginning_on_needs_to_be_before_ending_on: Beginning on needs to be before ending
+        on
+      date_in_future: Date in future
+      ending_on: Ending on
+  generic:
+    back_link: Back
+    save: Save

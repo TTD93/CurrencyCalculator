@@ -1,0 +1,31 @@
+require:
+  - rubocop-rspec
+  - rubocop-rails
+AllCops:
+  Exclude:
+    - 'Gemfile*'
+    - 'bin/**/*'
+    - 'out/**/*'
+    - 'tmp/**/*'
+    - 'config/**/*'
+    - 'node_modules/**/*'
+
+Layout/LineLength:
+  Max: 120
+  Exclude:
+    - 'db/schema.rb'
+
+Style/ClassAndModuleChildren:
+  Enabled: false
+
+Rails/FilePath:
+  Enabled: false
+
+Style/Documentation:
+  Enabled: false
+
+Metrics/MethodLength:
+  Max: 50
+
+Metrics/AbcSize:
+  Max: 100
