@@ -50,3 +50,5 @@ GRANT ALL ON currency_calculator_test.* TO dev_user@localhost;
 Add index on rate and date 
 
 Save rate_cents as decimals instead. This will ensure we get a more precise calculation
+
+Refactor graph to a class
